@@ -1,5 +1,5 @@
 body {
-  background-color: #101b1c;
+  background-color: rgba(0, 21, 255, 0.368);
 }
 
 .Nav {
@@ -36,6 +36,26 @@ body {
   vertical-align: middle;
 }
 
+.Form {
+  background-color: rgba(0, 21, 255, 0.368);
+  width: 300px;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.Form input {
+  background-color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 20px;
+  padding: 8px 19px;
+}
+
+.SignOut {
+  display: none;
+}
+
 body::after {
   content: "";
   position: fixed;
@@ -49,9 +69,3 @@ body::after {
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
-  pointer-events: none;
-}
-
-* {
-  color: white;
-}
