@@ -51,3 +51,7 @@ body::after {
   background-position: center;
   pointer-events: none;
 }
+
+* {
+  color: white;
+}
