@@ -1,0 +1,53 @@
+}
+
+.Nav {
+  background-color: rgba(0, 21, 255, 0.342);
+  height: 50px;
+  width: 550px;
+  color: rgba(255, 255, 255, 0.089);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-radius: 90px;
+
+  background-image: url("https://raw.githubusercontent.com/amr010920/ronetrevlist/refs/heads/main/images%20(7)-pixelated.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.Nav a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  padding: 8px 19px;
+  border-radius: 20px;
+  transition: background-color 0.1s;
+}
+
+.Nav a:hover {
+  background-color: rgb(0, 0, 0);
+}
+
+.revival-logo {
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  z-index: 2147483647;
+  width: 500px;
+  height: 500px;
+  opacity: 0.2;
+  background-image: url("https://raw.githubusercontent.com/amr010920/ronetrevlist/refs/heads/main/e-12-7-2026.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none;
+}
+
+
