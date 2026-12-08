@@ -55,20 +55,3 @@ body {
 .SignOut {
   display: none;
 }
-
-
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  z-index: 2147483647;
-  width: 500px;
-  height: 500px;
-  opacity: 0.2;
-  background-image: url("https://raw.githubusercontent.com/amr010920/ronetrevlist/refs/heads/main/e-12-7-2026.png");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  pointer-events: none;
-}
