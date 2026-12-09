@@ -70,6 +70,9 @@ function signUpMessage(text) {
   if (text.indexOf("Password") !== -1) {
     return "password too short";
   }
+  if (text.indexOf("Email rate limit exceeded") !== -1) {
+    return "turn off confirm email in supabase";
+  }
   if (text.indexOf("rate limit") !== -1) {
     return "try again later";
   }
