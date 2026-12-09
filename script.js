@@ -34,7 +34,8 @@ function becomeAdmin(user) {
 }
 
 function signUp() {
-  let username = document.getElementById("username").value.trim().toLowerCase();
+  let field = document.getElementById("username") || document.getElementById("email");
+  let username = field.value.trim().toLowerCase();
   let password = document.getElementById("password").value;
   let msg = document.getElementById("msg");
   if (ready() === false) {
@@ -76,7 +77,8 @@ function signUpMessage(text) {
 }
 
 function signIn() {
-  let username = document.getElementById("username").value.trim().toLowerCase();
+  let field = document.getElementById("username") || document.getElementById("email");
+  let username = field.value.trim().toLowerCase();
   let password = document.getElementById("password").value;
   let msg = document.getElementById("msg");
   if (ready() === false) {
@@ -271,7 +273,7 @@ if (client) {
     if (result.data.user) {
       let username = result.data.user.email.split("@")[0];
       setNav(username);
-      if (form) {
+      if (form && document.title === "Sign in") {
         form.style.display = "none";
       }
       if (signout) {
